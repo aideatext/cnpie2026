@@ -1,0 +1,8 @@
+{
+  "name": "AIdeaText -- Proyectos de Innovación del CNPIE 2026 — FONDEP Perú",
+  "description": "Herramienta de análisis semántico y retroalimentación socrática para proyectos de innovación educativa.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
